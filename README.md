@@ -1,4 +1,4 @@
-# Vika Permata Joe — Portfolio V14
+# Vika Permata Joe — Portfolio
 
 Extract all files together and open index.html. No install or build step is needed.
 
